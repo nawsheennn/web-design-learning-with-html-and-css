@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            .first-image {
+                width: 200px;
+                border-radius: 10px;
+            }
+            .second-image {
+                width: 200px;
+                height: 200px;
+                object-fit: fill;
+            }
+            .third-image {
+                width: 200px;
+                height: 200px;
+                object-fit: cover;
+                object-position: left;
+                border-radius: 100px;
+            }
+
+            input {
+                padding-left: 12px;
+                padding-right: 12px;
+                padding-top: 8px;
+                padding-bottom: 8px;
+                font-size: 17px;
+            }
+            .first-searchbox {
+                border-width: 1px;
+                border-radius: 8px;
+                border-style: solid;    
+            }
+            .second-searchbox {
+                width: 600px;
+                border-style: none;
+                border-radius: 16px;
+                box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.3);
+            }
+
+            .linkedin {
+                color: rgba(0, 0, 0, 0.6);
+                margin-bottom: 5px;
+                font-size: 16px; /*default font size for paragraph element*/
+            }
+            .email-input {
+                /* margin-top: 0px;
+                you don't need to do this cuz an input element naturally
+                doesn't have a border */
+                width: 340px;
+                /* height: 12px; */
+            }
+            .join-button {
+                margin-top: 16px;
+                padding-left: 140px;
+                padding-right: 140px;
+                padding-top: 10px;
+                padding-bottom: 10px;
+                background-color: rgb(55, 102, 197);
+                color: white;
+                border-style: none;
+                border-radius: 18px;
+            }
+
+            .twitter-profile-pic {
+                width: 40px;
+                height: 40px;
+                object-fit: cover;
+                border-radius: 20px;
+                vertical-align: middle;
+            }
+            .tweet-box {
+                padding-right: 120px;
+                vertical-align: middle;
+                border-style: none;
+            }
+            .tweet-button {
+                color: white;
+                background-color: rgb(62, 178, 220);
+                font-size: 15px;
+                padding-left: 15px;
+                padding-right: 15px;
+                padding-top: 5px;
+                padding-bottom: 5px;
+                border-style: none;
+                border-radius: 13px;
+                vertical-align: middle;
+            }
+        </style>
+    </head>
+
+    <body>
+        <img class="first-image" src="thumbnails/jiaqi-zhang-unsplash.jpg"> 
+        <img class="second-image" src="thumbnails/jiaqi-zhang-unsplash.jpg"> 
+        <img class="third-image" src="thumbnails/jiaqi-zhang-unsplash.jpg"> 
+        
+        <p> 7d: </p>
+        <input class="first-searchbox" type="text" placeholder="Search">
+        
+        <p> 7e: </p>
+        <input class="second-searchbox" type="text" 
+        placeholder="Search Google or type a URL">
+
+        <p> 7f: </p>
+        <p class="linkedin"> Email </p>
+        <input class="email-input" type="email">
+        <p class="linkedin"> By clicking Agree & Join, you agree to the privacy policy.</p>
+        <button class="join-button"> Agree & Join </button>
+
+        <p> 7g: </p>
+        <img class="twitter-profile-pic" src="thumbnails/jiaqi-zhang-unsplash.jpg">
+        <input class="tweet-box" type="text" placeholder="What's happening?">
+        <button class="tweet-button"> Tweet </button>
+    </body>
+</html>
