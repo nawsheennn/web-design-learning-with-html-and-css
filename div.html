@@ -1,0 +1,178 @@
+<div class="red-square"> </div>
+
+<div class="green-circle"> </div>
+
+<div class="service-query">
+    <p> Satisfied with our service? </p>
+    <button> Yes </button>
+    <button> No </button>
+</div>
+
+<div class="yt-music">
+    <p class="install-yt"> Install YouTube Music </p>
+    <p class="add-yt"> Add YouTube Music to your desktop for quick and
+        easy access </p>
+</div>
+
+<div class="tweet">
+    <img class="twitter-profile-pic" src="thumbnails/jiaqi-zhang-unsplash.jpg">
+    <input class="tweet-box" type="text" placeholder="What's happening?">
+    <button class="tweet-button"> Tweet </button>
+</div>
+
+<div class="facebook-people">
+<div class="facebook-person">
+    <img class="facebook-profile-pic" src="thumbnails/jiaqi-zhang-unsplash.jpg">
+    <p class="facebook-user"> Oliver </p>
+    <p class="facebook-mutuals"> 2 mutual friends </p>
+    <button class="facebook-add-friend"> Add Friend </button>
+</div>
+
+<div class="facebook-person">
+    <img class="facebook-profile-pic" src="thumbnails/jiaqi-zhang-unsplash.jpg">
+    <p class="facebook-user"> Mimi </p>
+    <p class="facebook-mutuals"> 4 mutual friends </p>
+    <button class="facebook-add-friend"> Add Friend </button>
+</div>
+
+<div class="facebook-person">
+    <img class="facebook-profile-pic" src="thumbnails/jiaqi-zhang-unsplash.jpg">
+    <p class="facebook-user"> Rex </p>
+    <p class="facebook-mutuals"> 3 mutual friends </p>
+    <button class="facebook-add-friend"> Add Friend </button>
+</div>
+</div>
+
+<style>
+    div {
+        font-family: arial;
+    }
+
+    .red-square {
+        width: 100px;
+        height: 100px;
+        background-color: red;
+        display: inline-block;
+    }
+    .green-circle {
+        width: 100px;
+        height: 100px;
+        border-radius: 50px;
+        background-color: green;
+        display: inline-block;
+        /* when you create two inline-block divs like this,
+        there is already a bit of gap between them, but you can
+        still add a margin to either of them. */
+    }
+
+
+    .service-query {
+        width: 400px;
+        border-style: solid;
+        padding-left: 16px;
+        /* this could also be done by separately adding a 
+        margin-left to every element in the div. */
+        padding-bottom: 16px;
+        border-width: 1px;
+        border-color: rgb(150, 150, 150);
+        margin-top: 30px;
+    }
+
+
+    .yt-music {
+        width: 380px;
+        border-style: solid;
+        padding-left: 15px;
+        background-color: black;
+        margin-top: 30px;
+    }
+    .install-yt {
+        font-weight: bold;
+        font-size: large;
+        color: white;
+    }
+    .add-yt {
+        color: rgb(150, 150, 150);
+    }
+
+
+    .tweet {
+        display: inline-block;
+        margin-top: 30px;
+        /*width: 250px;*/
+        box-shadow: 0px 0px 3px 3px rgba(0, 0, 0, 0.3);
+        /* +x_shift -y_shift blur_radius spread_radius color */
+        border-radius: 3px;
+        padding-left: 12px;
+        padding-right: 15px;
+        padding-top: 12px;
+        padding-bottom: 12px;
+        border-radius: 5px;
+    }
+    .twitter-profile-pic {
+        width: 40px;
+        height: 40px;
+        object-fit: cover;
+        border-radius: 20px;
+        vertical-align: middle;
+    }
+    .tweet-box {
+        padding-right: 120px;
+        vertical-align: middle;
+        border-style: none;
+    }
+    .tweet-button {
+        color: white;
+        background-color: rgb(62, 178, 220);
+        font-size: 15px;
+        padding-left: 15px;
+        padding-right: 15px;
+        padding-top: 5px;
+        padding-bottom: 5px;
+        border-style: none;
+        border-radius: 13px;
+        vertical-align: middle;
+    }
+
+
+    /* used facebook-people cuz both tweet and facebook-person
+    are inline block and they were coming into the same line*/
+    .facebook-person {
+        display: inline-block;
+        box-shadow: 0px 0px 10px 2px rgba(0, 0, 0, 0.2);
+        margin-left: 10px;
+        margin-right: 10px;
+        margin-top: 50px;
+    }
+    .facebook-profile-pic {
+        width: 180px;
+        height: 180px;
+        object-fit: fill;
+    }
+    .facebook-user {
+        margin-top: 8px;
+        font-weight: bold;
+        margin-left: 8px;
+        margin-bottom: 5px;
+    }
+    .facebook-mutuals {
+        margin-top: 5px;
+        margin-left: 8px;
+        color: rgb(150, 150, 150);
+        font-size: small;
+        margin-bottom: 8px;
+    }
+    .facebook-add-friend {
+        background-color: rgb(40, 115, 200);
+        color: white;
+        padding-left: 12px;
+        padding-right: 12px;
+        padding-top: 8px;
+        padding-bottom: 8px;
+        margin-left: 8px;
+        margin-bottom: 8px;
+        border-style: none;
+        border-radius: 3px;
+    }
+
+</style>
