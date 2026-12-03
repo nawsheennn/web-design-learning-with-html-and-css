@@ -1,2 +1,2 @@
-# web-design-learning-with-html-and-css
-I followed SuperSimpleDev's full course on HTML and CSS and implemented the practice exercises to get hands-on practice for web designing.
+# Web Design Learning with HTML and CSS
+Following a full course on HTML and CSS by SuperSimpleDev, I implemented the practice exercises to get hands-on practice for web designing.
