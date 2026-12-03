@@ -1,0 +1,169 @@
+<div class="suggested-friends">
+    <div class="person">
+        <div class="profile-pic">
+            <img src="thumbnails/jiaqi-zhang-unsplash.jpg">
+        </div>
+
+        <div class="user-info">
+            <p class="user-name"> Oliver </p>
+            <div class="mutuals">
+                <div class="mutual-pic">
+                    <img class="mutual-profile-pic" src="thumbnails/thumbnail-1.webp">
+                </div>
+
+                <div class="mutual-number">
+                    4 mutual friends
+                </div>
+            </div>
+            <button> Add Friend </button>
+        </div>
+    </div>
+
+
+    <div class="person">
+        <div class="profile-pic">
+            <img src="thumbnails/thumbnail-1.webp">
+        </div>
+
+        <div class="user-info">
+            <p class="user-name"> Mimi </p>
+            <div class="mutuals">
+                <div class="mutual-pic">
+                    <img class="mutual-profile-pic" src="thumbnails/jiaqi-zhang-unsplash.jpg">
+                </div>
+
+                <div class="mutual-number">
+                    2 mutual friends
+                </div>
+            </div>
+            <button> Add Friend </button>
+        </div>
+    </div>
+
+
+    <div class="person">
+        <div class="profile-pic">
+            <img src="thumbnails/jiaqi-zhang-unsplash.jpg">
+        </div>
+
+        <div class="user-info">
+            <p class="user-name"> Rex </p>
+            <div class="mutuals"> 
+                <div class="mutual-pic">
+                    <img class="mutual-profile-pic" src="thumbnails/thumbnail-1.webp">
+                </div>
+
+                <div class="mutual-number">
+                    3 mutual friends
+                </div>
+            </div>
+            <button> Add Friend </button>
+        </div>
+    </div>
+</div>
+
+<style>
+    .suggested-friends {
+        height: 400px;
+    }
+
+    /* I kept thinking that inline-block wasn't working cuz the 
+    person divs kept going into different lines. But then realized
+    that was only happening because my browser window was
+    minimized and there wasn't enough width in the body to be able
+    to show the divs side by side. Got solved when I maximized
+    the window. */
+    .person {
+        display: inline-block;
+        width: 250px;
+        height: inherit;
+        margin: 0px 10px 0px 10px;
+        vertical-align: top;
+        box-shadow: 0px 0px 10px 1px rgba(0, 0, 0, 0.3);
+    }
+
+    .profile-pic {
+        height: 250px;
+        width: inherit;
+    }
+
+    img {
+        width: inherit;
+        height: inherit;
+        object-fit: fill;
+    }
+
+    .user-info {
+        height: 150px;
+        width: inherit;
+    }
+
+    .user-name {
+        margin-top: 0px;
+        padding-top: 12px;
+        margin-bottom: 0px;
+        padding-bottom: 12px;
+        padding-left: 10px;
+        font-size: large;
+        font-weight: bold;
+    }
+
+    .mutuals {
+        width: inherit;
+        height: 40px;
+        padding-left: 10px;
+        box-sizing: border-box;
+        /* I supposed the default box-sizing for divs is content-box
+        (unlike paras whose default is border-box). This was
+        making the width of the div 250px and the padding-left
+        of 10px was added on top of it, to make the entire width
+        260px.
+        So I changed to border-box to ensure that the padding is
+        included within the width. */
+    }
+
+    .mutual-pic {
+        display: inline-block;
+        width: 40px;
+        height: inherit;
+        vertical-align: middle;
+    }
+
+    .mutual-profile-pic {
+        border-radius: 50%;
+        object-fit: cover;
+        object-position: left;
+    }
+
+    .mutual-number {
+        display: inline-block;
+        width: 195.5px;
+        /* we can't set the width to 250-40-10 = 200px cuz
+        there is a space between the mutual-pic div and the
+        mutual-number div, and the space takes up 4px in
+        times new roman and 4.5px in arial. */
+        height: inherit;
+        box-sizing: border-box;
+        padding: 10px 10px 10px 10px;
+        color: rgba(0, 0, 0, 0.6);
+        font-size: 18px;
+        vertical-align: middle;
+    }
+
+    button {
+        margin-top: 12px;
+        margin-bottom: 12px;
+        /* height: 41px; */
+        margin-left: 10px;
+        padding: 10px 25px 10px 25px;
+        font-size: large;
+        border-style: none;
+        color: white;
+        background-color: hsl(214, 80%, 50%);
+        border-radius: 5px;
+    }
+
+    div {
+        font-family: arial;
+    }
+</style>
