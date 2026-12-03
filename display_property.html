@@ -1,0 +1,136 @@
+<p> 8a: </p>
+<input class="input-8a" type="text" placeholder="Name">
+<input class="input-8a" type="text" placeholder="Email">
+<style>
+    .input-8a {
+        display: block;
+        margin-bottom: 4px;
+    }
+</style>
+
+<p> 8b: </p>
+<p class="survey-text"> Thanks for chatting with our customer support.
+    Would you like to take our quick survery? </p>
+<button> Yes </button>
+<button> No </button>
+<style>
+    .survey-text {
+        display: inline-block;
+        width: 200px;
+        vertical-align: middle;
+        margin-top: 0px;
+    }
+</style>
+
+<p> 8d: </p>
+<input class="names-8d" type="text" placeholder="First name">
+<input class="names-8d" type="text" placeholder="Last name">
+<input class="email-8d" type="text" placeholder="Email">
+<button class="sign-up"> Sign Up </button>
+<style>
+    .names-8d {
+        padding-left: 12px;
+        padding-right: 12px;
+        padding-top: 8px;
+        padding-bottom: 8px;
+        border-radius: 5px;
+        border-style: solid;
+        border-width: 1px;
+        width: 150px;
+        margin-bottom: 10px;
+    }
+    .email-8d {
+        display: block;
+        padding-left: 12px;
+        padding-right: 12px;
+        padding-top: 8px;
+        padding-bottom: 8px;
+        border-radius: 5px;
+        border-style: solid;
+        border-width: 1px;
+        width: 304px;
+        margin-bottom: 10px;
+    }
+    .sign-up {
+        color: white;
+        background-color: rgb(21, 117, 221);
+        border-style: none;
+        border-radius: 5px;
+        padding-left: 128px;
+        padding-right: 128px;
+        padding-top: 12px;
+        padding-bottom: 12px;
+    }
+</style>
+
+<p> 8e: </p>
+<p class="request-ride-text"> Request a ride now </p>
+<input class="locations" type="text" placeholder="Enter pickup location">
+<input class="locations" type="text" placeholder="Enter destination">
+<button class="request-ride-button"> Request now </button>
+<button class="schedule-ride-button"> Schedule for later </button>
+
+<style>
+    .request-ride-text {
+        font-size: xx-large;
+        margin-bottom: 22px;
+        /* because we changed font-size, margin automatically
+        changed to 32px with it, so i lowered it to 22px. */
+    }
+    .locations {
+        display: block;
+        background-color: rgb(235, 235, 235);
+        padding-left: 25px;
+        padding-right: 25px;
+        padding-top: 15px;
+        padding-bottom: 15px;
+        width: 400px;
+        border-style: none;
+        margin-bottom: 5px;
+    }
+    .request-ride-button {
+        margin-top: 22px;
+        color: white;
+        background-color: black;
+        border-style: none;
+        padding-left: 28px;
+        padding-right: 28px;
+        padding-top: 12px;
+        padding-bottom: 12px;
+        margin-right: 15px;
+    }
+    .schedule-ride-button {
+        border-style: none;
+        padding-left: 28px;
+        padding-right: 28px;
+        padding-top: 12px;
+        padding-bottom: 12px;
+    }
+    button:hover {
+        cursor: pointer;
+    }
+</style>
+<!-- 
+When you have two block elements on top of each other, say two 
+default paragraphs, the greater of the two margins is applied
+between them. For example, if para1 has margin-bottom 10px,
+and para2 has margin-top 20px, then the gap between para1 and
+para2 is 20px. Another example, if para1 has margin-bottom
+5px, and para2 has margin-top 0px, then the gap between them
+is 5px.
+
+However, when you have a block element and an inline element
+one after the other, their margins are summed together. For
+example, if you have a default paragraph on top with margin-bottom
+10px, and a default button underneath it with margin-top 15px, 
+then the gap between them is 10+15=25px.
+
+Another thing to note, if you have two buttons underneath a
+paragraph, and the paragraph marging-bottom is 10px, the
+button1 margin-top is 15px, and the button2 margin-top is 12px,
+then the gap applied between the paragraph and the two buttons
+is 10+15=25px. This is because the buttons are inline elements
+and have to be aligned with each other on a single line,
+ so whichever button has the greater margin forces the other 
+button to align with it.
+-->
